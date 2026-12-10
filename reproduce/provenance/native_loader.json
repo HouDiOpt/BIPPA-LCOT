@@ -1,0 +1,27 @@
+{
+  "release_manifest": {
+    "path": "bippa/_frozen/MANIFEST.md5",
+    "md5": "1069b4788d3a1d5c3a7866fdadf0ed45",
+    "sha256": "8fec3999d5145279e636468598e57610177bb9a08874913b18345df1be52dbd0"
+  },
+  "native_loader": {
+    "path": "bippa/_frozen/native_library.py",
+    "md5": "e97df1fd380d2d6ab3054587ed87a629",
+    "sha256": "91dc2433c6a69597da0d269df65a96c05241f7beaaf44568302d7ac9b45de44c"
+  },
+  "status": "Implemented",
+  "compiler_order_linux": [
+    "g++",
+    "CXX",
+    "clang++",
+    "ziglang",
+    "bundled prebuilt library"
+  ],
+  "compiler_order_other": [
+    "CXX",
+    "g++",
+    "clang++",
+    "ziglang",
+    "bundled prebuilt library"
+  ]
+}

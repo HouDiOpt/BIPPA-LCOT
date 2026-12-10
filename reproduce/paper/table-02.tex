@@ -1,0 +1,38 @@
+\begin{table}[!htbp]
+\centering
+\caption{Compared methods. LEMON-CS is the cost scaling method of LEMON, iEPPA is an inexact entropic proximal point method and SqSN is a sparse smoothing Newton method.}\label{tab:methods}
+\footnotesize
+\setlength{\tabcolsep}{2.4pt}
+\begin{tabular}{@{}lcccl@{}}
+\toprule
+Method & CPU & GPU & Classes & Software\\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Simplex methods}}\\
+Gurobi-DS & $\checkmark$ & \textendash & A--D & Gurobi 13.0.3~\cite{gurobimanual}\\
+CPLEX-DS & $\checkmark$ & \textendash & A--D & CPLEX 22.2~\cite{ibmcplexmanual}\\
+CPLEX-Net & $\checkmark$ & \textendash & A, B & CPLEX 22.2~\cite{ibmcplexmanual}\\
+LEMON-Net & $\checkmark$ & \textendash & A, B & LEMON 1.3.1~\cite{dezso2011lemon}\\
+POT-EMD & $\checkmark$ & \textendash & A & POT 0.9.5~\cite{POT}\\
+\addlinespace[2pt]\multicolumn{5}{@{}l}{\emph{Interior-point methods}}\\
+Gurobi-Bar & $\checkmark$ & \textendash & A--D & Gurobi 13.0.3~\cite{gurobimanual}\\
+CPLEX-Bar & $\checkmark$ & \textendash & A--D & CPLEX 22.2~\cite{ibmcplexmanual}\\
+MOSEK-IPM & $\checkmark$ & \textendash & A--D & MOSEK 11~\cite{mosekmanual}\\
+\addlinespace[2pt]\multicolumn{5}{@{}l}{\emph{Other methods}}\\
+LEMON-CS & $\checkmark$ & \textendash & A, B & LEMON 1.3.1~\cite{dezso2011lemon}\\
+iEPPA & $\checkmark$ & \textendash & B & code of~\cite{chu2023ieppa}\\
+SqSN & $\checkmark$ & \textendash & A & code of~\cite{hou2024sparse}\\
+\addlinespace[2pt]\multicolumn{5}{@{}l}{\emph{First-order methods}}\\
+HPR-LP & \textendash & $\checkmark$ & A--D & HPR-LP-C 0.1.3~\cite{chen2025hprlp}\\
+cuPDLPx & \textendash & $\checkmark$ & A--D & cuPDLPx 0.3.0~\cite{lu2025cupdlpx}\\
+cuOpt-PDLP & \textendash & $\checkmark$ & A--D & cuOpt 26.10~\cite{cuoptsoftware}\\
+Gurobi-PDHG & $\checkmark$ & $\checkmark$ & A--D & Gurobi 13.0.3~\cite{gurobimanual}\\
+PDOT & \textendash & $\checkmark$ & A & code of~\cite{lu2024pdot}\\
+BADMM & $\checkmark$ & $\checkmark$ & A & code of~\cite{hou2026otbadmm}\\
+\addlinespace[2pt]\multicolumn{5}{@{}l}{\emph{Methods using the grid structure}}\\
+BADMM-2D & $\checkmark$ & $\checkmark$ & A & code of~\cite{hou2026otbadmm}\\
+HOT & $\checkmark$ & $\checkmark$ & A & code of~\cite{zhang2025hot}\\
+HALO & \textendash & $\checkmark$ & A & code of~\cite{xia2026halo}\\
+HELLO & \textendash & $\checkmark$ & A & code of~\cite{xia2026hello}\\
+\bottomrule
+\end{tabular}
+\end{table}

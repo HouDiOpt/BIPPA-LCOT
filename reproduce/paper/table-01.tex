@@ -1,0 +1,29 @@
+\begin{table}[!htbp]
+\centering
+\caption{Test problems, $m=n\in\{4096,16384\}$.}\label{tab:families}
+\begin{footnotesize}
+\setlength{\tabcolsep}{2.7pt}
+\begin{tabular}{llccccl}
+\toprule
+& & & \multicolumn{3}{c}{Side constraints} & \\
+\cmidrule(lr){4-6}
+Prob. & Description & Bounds & Type & Eq. & Ineq. & Ref. \\
+\midrule
+A1 & OT, WhiteNoise & \textendash & \textendash & \textendash & \textendash & \cite{schrieber2016dotmark} \\
+A2 & OT, ClassicImages & \textendash & \textendash & \textendash & \textendash & \cite{schrieber2016dotmark} \\
+\addlinespace[2pt]
+B1 & capacity-constrained OT & $n^2$ & \textendash & \textendash & \textendash & \cite[Sec.~4.1]{chu2023ieppa} \\
+B2 & capacity-constrained OT, grid & $n^2$ & \textendash & \textendash & \textendash & \cite[Sec.~3.5]{wu2023double} \\
+\addlinespace[2pt]
+C1 & Pareto transport & \textendash & dense & \textendash & $1$ & \cite[Sec.~5]{tang2024constrained} \\
+C2 & random assignment & \textendash & dense & $1$ & $1$ & \cite[Sec.~5]{tang2024constrained} \\
+C3 & balanced allocation & \textendash & row-wise & $n$ & \textendash & \cite[Secs.~3, 6]{tang2025martingale} \\
+C4 & stochastic ranking & \textendash & row-wise & \textendash & $\lceil n/20\rceil-1$ & \cite[Sec.~6]{tang2025martingale} \\
+\addlinespace[2pt]
+D1 & B1 with C1, C2 constraints & $n^2$ & dense & $1$ & $4$ & \cite{chu2023ieppa,tang2024constrained} \\
+D2 & C3 with capacities & $n^2$ & row-wise & $n$ & \textendash & \cite[Secs.~3, 6]{tang2025martingale} \\
+D3 & C4 with capacities & $n^2$ & row-wise & \textendash & $\lceil n/20\rceil$ & \cite[Sec.~6]{tang2025martingale} \\
+\bottomrule
+\end{tabular}
+\end{footnotesize}
+\end{table}

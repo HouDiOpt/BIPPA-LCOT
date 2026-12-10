@@ -1,0 +1,77 @@
+% Flow of Algorithm 1 (BIPP). Included by main.tex; needs tikz with arrows.meta, positioning, calc, shapes.geometric.
+\definecolor{fInk}{HTML}{39434F}
+\definecolor{fFree}{HTML}{C0420E}
+\definecolor{fU}{HTML}{8E98A4}
+\definecolor{fZero}{HTML}{FFFFFF}
+\definecolor{fB1}{HTML}{C6DBEF}
+\definecolor{fB2}{HTML}{9ECAE1}
+\definecolor{fB3}{HTML}{4A88C2}
+\definecolor{fB4}{HTML}{1F5A96}
+\definecolor{fBandFull}{HTML}{EEF4FA}
+\definecolor{fBandRed}{HTML}{FBF0EA}
+\definecolor{fPrice}{HTML}{5A2D91}
+\begin{tikzpicture}[
+  font=\small, line width=0.5pt, draw=fInk, text=fInk,
+  >={Stealth[length=4.2pt,width=3.4pt]},
+  box/.style={rectangle, rounded corners=3pt, draw=fInk!70, fill=white, align=center,
+              inner xsep=5pt, inner ysep=4pt, minimum height=0.9cm},
+  dec/.style={diamond, aspect=1.7, draw=fInk!70, fill=white, align=center, inner sep=1pt},
+  flow/.style={->, draw=fInk, line width=0.6pt},
+  lab/.style={font=\footnotesize, text=fInk!85, align=center},
+  band/.style={rounded corners=6pt, draw=none},
+  title/.style={font=\small\bfseries, text=fInk, anchor=north west}
+]
+% cell size of the matrix icons
+\def\cs{0.155}
+% \icon{x}{y}{rows}: rows are lists of colour names, top row first
+\newcommand{\icon}[3]{%
+  \begin{scope}[shift={(#1,#2)}]
+    \foreach \row [count=\i] in {#3}{%
+      \foreach \c [count=\j] in \row{%
+        \fill[\c] ({(\j-4)*\cs},{(4-\i)*\cs}) rectangle ++(\cs,\cs);}}%
+    \draw[fInk!60, line width=0.35pt] (-3*\cs,-3*\cs) rectangle (4*\cs,4*\cs);
+  \end{scope}}
+% inline legend squares
+\newcommand{\sq}[1]{\tikz[baseline=-0.6ex]\draw[sharp corners,fInk!60,line width=0.3pt,fill=#1] (0,-0.075) rectangle (0.15,0.075);}
+
+% bands
+\fill[band, fBandFull] (0,-0.15) rectangle (4.4,4.85);
+\fill[band, fBandRed] (5.4,-0.15) rectangle (17.2,4.85);
+\node[title] at (0.15,4.75) {Full phase};
+\node[title] at (5.55,4.75) {Reduced phase};
+
+% full phase: every entry is updated
+\icon{2.15}{3.2}{{fB2,fB1,fB3,fB1,fB2,fB4,fB1},{fB1,fB3,fB2,fB2,fB1,fB2,fB3},{fB4,fB2,fB1,fB3,fB2,fB1,fB2},
+                 {fB2,fB1,fB4,fB2,fB3,fB2,fB1},{fB1,fB3,fB2,fB1,fB2,fB4,fB2},{fB3,fB2,fB1,fB2,fB4,fB1,fB2},
+                 {fB2,fB4,fB2,fB3,fB1,fB2,fB1}}
+\node[lab] at (2.23,2.45) {all $mn$ entries};
+\node[box] (F) at (2.2,1.3) {proximal step\\[-1pt]{\footnotesize block coordinate cycle}};
+\draw[flow] ([xshift=6pt]F.south) .. controls +(0.3,-0.75) and +(-0.3,-0.75) .. node[lab,below=0pt] {repeat} ([xshift=-6pt]F.south);
+
+% switch and identification
+\node[box] (R) at (8.0,1.3) {proximal step\\[-1pt]{\footnotesize Newton-CG}};
+\draw[flow] (F.east) -- (R.west);
+\node[lab, fill=white, rounded corners=2pt, inner sep=2pt] at (4.9,1.3) {switch\\[-1pt]identify};
+
+% reduced phase: only the free entries are updated
+\icon{6.6}{3.2}{{fFree,fU,fU,fZero,fZero,fZero,fZero},{fU,fFree,fFree,fZero,fZero,fZero,fZero},{fZero,fZero,fFree,fU,fZero,fZero,fZero},
+                {fZero,fZero,fU,fFree,fFree,fZero,fZero},{fZero,fZero,fZero,fZero,fFree,fU,fZero},{fZero,fZero,fZero,fZero,fU,fFree,fU},
+                {fZero,fZero,fZero,fZero,fZero,fU,fFree}}
+\node[lab] at (6.68,2.3) {only free entries\\[-1pt]are updated};
+
+\node[dec] (D) at (11.4,1.3) {\footnotesize evaluate\\[-1pt]\footnotesize residuals};
+\draw[flow] (R.east) -- (D.west);
+\node[box] (O) at (15.75,1.3) {output\\[-1pt]{\footnotesize verified on~\eqref{eq:lcot}}};
+\draw[flow] (D.east) -- node[lab,above=1pt] {$\eta_{\max}\le{\rm tol}$} (O.west);
+
+\node[box, align=left, inner xsep=6pt] (C) at (11.4,3.45)
+  {\sq{fZero}\,\sq{fU}\,${\to}$\,\sq{fFree}\;\; pricing, repair\\[1pt]
+   \sq{fFree}\,${\to}$\,\sq{fZero}\,\sq{fU}\;\; shrinking};
+\node[lab, anchor=south] at (C.north) {change the configuration};
+\draw[flow] (D.north) -- node[lab,right=1pt] {otherwise} (C.south);
+\draw[flow] (C.west) -| ([xshift=10pt]R.north);
+
+% legend
+\node[lab, anchor=west] at (0.15,-0.5)
+  {\sq{fFree}~free\qquad \sq{fZero}~fixed at $0$\qquad \sq{fU}~fixed at $U$};
+\end{tikzpicture}

@@ -1,0 +1,324 @@
+{
+  "results": [
+    {
+      "id": "bippa_cpu_OT_CI_4096_H",
+      "paper": "A2",
+      "platform": "cpu",
+      "family": "OT_CI",
+      "n": 4096,
+      "tier": "H",
+      "status": "accurate",
+      "time": 2.255882148921425,
+      "eta_max": 3.008661556648567e-09,
+      "peak_rss_bytes": 878727168,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.14801127708104383,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.14801127708104383
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_CI_4096_M",
+      "paper": "A2",
+      "platform": "cpu",
+      "family": "OT_CI",
+      "n": 4096,
+      "tier": "M",
+      "status": "accurate",
+      "time": 1.7863060269150237,
+      "eta_max": 2.1569268524329012e-06,
+      "peak_rss_bytes": 871518208,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.14801127708104383,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.14801127708104383
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_CI_16384_H",
+      "paper": "A2",
+      "platform": "cpu",
+      "family": "OT_CI",
+      "n": 16384,
+      "tier": "H",
+      "status": "accurate",
+      "time": 43.271497252333575,
+      "eta_max": 5.529840273228437e-09,
+      "peak_rss_bytes": 6864527360,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 2.4488224486758554,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 2.4488224486758554
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_CI_16384_M",
+      "paper": "A2",
+      "platform": "cpu",
+      "family": "OT_CI",
+      "n": 16384,
+      "tier": "M",
+      "status": "accurate",
+      "time": 32.953795717354296,
+      "eta_max": 5.057271193105913e-06,
+      "peak_rss_bytes": 6864216064,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 2.4488224486758554,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 2.4488224486758554
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_CI_4096_H",
+      "paper": "A2",
+      "platform": "gpu",
+      "family": "OT_CI",
+      "n": 4096,
+      "tier": "H",
+      "status": "accurate",
+      "time": 1.0671262136871746,
+      "eta_max": 3.0842619639293105e-09,
+      "peak_rss_bytes": 883679232,
+      "peak_gpu_bytes": 1055981568,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.011471798296383895,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.011471798296383895
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_CI_4096_M",
+      "paper": "A2",
+      "platform": "gpu",
+      "family": "OT_CI",
+      "n": 4096,
+      "tier": "M",
+      "status": "accurate",
+      "time": 0.6096997237160622,
+      "eta_max": 2.156926852432039e-06,
+      "peak_rss_bytes": 1001082880,
+      "peak_gpu_bytes": 1171324928,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.011471798296383895,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.011471798296383895
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_CI_16384_H",
+      "paper": "A2",
+      "platform": "gpu",
+      "family": "OT_CI",
+      "n": 16384,
+      "tier": "H",
+      "status": "accurate",
+      "time": 3.9243837310038288,
+      "eta_max": 5.529841883808408e-09,
+      "peak_rss_bytes": 3041075200,
+      "peak_gpu_bytes": 9224388608,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.02510030300102528,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02510030300102528
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_CI_16384_M",
+      "paper": "A2",
+      "platform": "gpu",
+      "family": "OT_CI",
+      "n": 16384,
+      "tier": "M",
+      "status": "accurate",
+      "time": 1.1088396130050313,
+      "eta_max": 5.057271169277654e-06,
+      "peak_rss_bytes": 3000803328,
+      "peak_gpu_bytes": 9224388608,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.02510030300102528,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02510030300102528
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_WN_4096_H",
+      "paper": "A1",
+      "platform": "cpu",
+      "family": "OT_WN",
+      "n": 4096,
+      "tier": "H",
+      "status": "accurate",
+      "time": 2.236646328586769,
+      "eta_max": 5.632202504592584e-09,
+      "peak_rss_bytes": 855699456,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.12481662639797636,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.12481662639797636
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_WN_4096_M",
+      "paper": "A1",
+      "platform": "cpu",
+      "family": "OT_WN",
+      "n": 4096,
+      "tier": "M",
+      "status": "accurate",
+      "time": 1.7531499286120853,
+      "eta_max": 2.1041391395708783e-06,
+      "peak_rss_bytes": 874594304,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.12481662639797636,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.12481662639797636
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_WN_16384_H",
+      "paper": "A1",
+      "platform": "cpu",
+      "family": "OT_WN",
+      "n": 16384,
+      "tier": "H",
+      "status": "accurate",
+      "time": 39.79857985422859,
+      "eta_max": 3.378888585863297e-09,
+      "peak_rss_bytes": 6875521024,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 2.3804420957967523,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 2.3804420957967523
+      }
+    },
+    {
+      "id": "bippa_cpu_OT_WN_16384_M",
+      "paper": "A1",
+      "platform": "cpu",
+      "family": "OT_WN",
+      "n": 16384,
+      "tier": "M",
+      "status": "accurate",
+      "time": 33.90568602117855,
+      "eta_max": 4.708137829657753e-06,
+      "peak_rss_bytes": 6877863936,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 2.3804420957967523,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 2.3804420957967523
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_WN_4096_H",
+      "paper": "A1",
+      "platform": "gpu",
+      "family": "OT_WN",
+      "n": 4096,
+      "tier": "H",
+      "status": "accurate",
+      "time": 1.0120285651366885,
+      "eta_max": 5.63240301199523e-09,
+      "peak_rss_bytes": 1008558080,
+      "peak_gpu_bytes": 1171324928,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.010770418883794264,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010770418883794264
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_WN_4096_M",
+      "paper": "A1",
+      "platform": "gpu",
+      "family": "OT_WN",
+      "n": 4096,
+      "tier": "M",
+      "status": "accurate",
+      "time": 0.5031498740729603,
+      "eta_max": 2.104139139603276e-06,
+      "peak_rss_bytes": 903159808,
+      "peak_gpu_bytes": 1171324928,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.010770418883794264,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010770418883794264
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_WN_16384_H",
+      "paper": "A1",
+      "platform": "gpu",
+      "family": "OT_WN",
+      "n": 16384,
+      "tier": "H",
+      "status": "accurate",
+      "time": 3.5419267484091677,
+      "eta_max": 3.3784895871762043e-09,
+      "peak_rss_bytes": 3041927168,
+      "peak_gpu_bytes": 9224388608,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.023066455557710697,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.023066455557710697
+      }
+    },
+    {
+      "id": "bippa_gpu_OT_WN_16384_M",
+      "paper": "A1",
+      "platform": "gpu",
+      "family": "OT_WN",
+      "n": 16384,
+      "tier": "M",
+      "status": "accurate",
+      "time": 1.0014936684444535,
+      "eta_max": 4.708137829657699e-06,
+      "peak_rss_bytes": 3000655872,
+      "peak_gpu_bytes": 9224388608,
+      "attempts": 1,
+      "package": "bippa/_frozen",
+      "setup_seconds": 0.023066455557710697,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.023066455557710697
+      }
+    }
+  ]
+}

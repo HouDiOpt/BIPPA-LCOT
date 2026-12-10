@@ -1,0 +1,50 @@
+# Conda recipe template.
+{% set name = "bippa-lcot" %}
+{% set version = "1.0.0" %}
+
+package:
+  name: {{ name }}
+  version: {{ version }}
+
+source:
+  path: ..
+  # conda-forge needs the released sdist URL and its sha256.
+
+build:
+  noarch: python
+  number: 0
+  # The sdist excludes prebuilt libraries. Kernels compile at first use.
+  script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python >=3.10
+    - pip
+    - setuptools >=77
+    - wheel
+  run:
+    - python >=3.10
+    - numpy
+    - scipy
+    - numba
+    # BIPPA compiles its C++ kernels at first use. Install gxx (Linux) or
+    # clangxx (macOS) from conda-forge, or use pip install ziglang.
+
+test:
+  imports:
+    - bippa
+    - bippa.compat
+    - bippa.bench
+  commands:
+    - python -c "import bippa"
+  # requires: [gxx]  # Optional for a future Linux test that compiles kernels.
+
+about:
+  home: https://github.com/HouDiOpt/BIPPA-LCOT
+  license: MIT
+  license_file: LICENSE
+  summary: BIPPA for linearly constrained optimal transport
+  # dev_url:
+
+# Fill in extra.recipe-maintainers before submitting to conda-forge.
+extra: {}

@@ -1,0 +1,7 @@
+recursive-include bippa/_frozen *.py *.cpp *.json *.md *.md5
+prune bippa/_frozen/prebuilt
+recursive-include reproduce/benchmark/ot/badmm_reference *.jl *.cu *.ptx *.toml *.md
+include setup.py
+graft tools
+graft examples
+global-exclude __pycache__ *.py[cod]

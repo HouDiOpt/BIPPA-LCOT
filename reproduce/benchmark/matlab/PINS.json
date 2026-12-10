@@ -1,0 +1,17 @@
+{
+  "ieppa_solvers/bcd_2d.m": "b38e068ef2f04ae77bd8f5d7a82ff9e83fc350948c5d7f95375001707479356a",
+  "ieppa_solvers/bcd_3d.m": "cebdcd2be96aff67526e4733f5a0072d475933b535a12dd2a285ba965f091ba0",
+  "ieppa_solvers/bregdist_2d.m": "d682cea2b4cd7d2cad14b4697c99cd0976ea9fc6bf87cade18aae0c588a95475",
+  "ieppa_solvers/bregdist_3d.m": "23afc24faefb63159cff24d3e0e1b95710512d56770ceefc0cbb9927a0df45c5",
+  "ieppa_solvers/dykstra.m": "f70018fd42e08c491b9000b2481c29a259b3c9e98d484f22ec10b168880c8086",
+  "ieppa_solvers/ieppa_2d.m": "a1e252e81c8ed677a656715e9a18388b3354bf67a9b739370397fbfffe3255e5",
+  "ieppa_solvers/ieppa_3d.m": "845eace145b19b13428f3c46ebfffeafeee94a6fd83a0ddf6a60e833ace75738",
+  "ieppa_solvers/ot_rounding_2d.m": "283f16a2275fa29f3e31438df585e16805e021008a204c7b4fa375eef13acc4f",
+  "ieppa_solvers/ot_rounding_3d.m": "00316c2af1cf0f57f5e5b939a1464b5efc1d0a4cb762c8312f3354a432255bfb",
+  "ieppa_solvers/stabilized_dykstra.m": "329c33deddc3015dad696f4986f8ed8a571099930d9bfda67873f28e47db49ff",
+  "lcot_matlab_driver.m": "6160651ad2736d74a3fea37b5cf2451a166020de6282b2d42d4829d515cc19ba",
+  "wrappers/ConstrainedOT_lcot.m": "d0e3e9156aefe74efcd562823b5b365691d25846a0f4b19b8381ed309094e32a",
+  "wrappers/dykstra_lcot.m": "1f1fe2191b10d62a17efb71d75ac41e115ff9dc91ee8782985d6c315c62336ad",
+  "wrappers/stabilized_dykstra_lcot.m": "63794bc73af3f8278c7fc2ff75422e00984e90ed7d98b5a13c35cba83832e727",
+  "ConstrainedOT.m": "28e3b750d7b56fe212dc6ee812f09f7f4e25e2c5c1ebbdd435724b5491d8480e"
+}

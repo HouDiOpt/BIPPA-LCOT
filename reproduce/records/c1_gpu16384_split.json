@@ -1,0 +1,46 @@
+{
+ "description": "Rerun of the C1 GPU m=n=16384 tier-H cell of BIPPA with the stage times recorded after the coarse level (snapshots[0]) and after the fine level (snapshots[1]); the fine-level times are their difference. Used only to divide the reduced phase of C1 in the phase-share figure.",
+ "run": {
+  "total_seconds": 88.40766827500192,
+  "coarse_seconds": 16.01670076099981,
+  "steps": 45,
+  "eta_max": 9.375057622416391e-09,
+  "certified": true,
+  "archived_cell": {
+   "total_seconds": 103.32530299000791,
+   "coarse_seconds": 16.362336960999528,
+   "steps": 45,
+   "eta_max": 9.375057622416391e-09
+  }
+ },
+ "fine_loop_seconds": 71.98075199000596,
+ "snapshots": [
+  {
+   "times": {
+    "pricing": 0.45505660999333486,
+    "pricing_dense": 0.45511936096590944,
+    "setup": 0.948533075832529,
+    "pcg": 11.44526287818735,
+    "line_search": 0.6836268970364472,
+    "factor": 4.565590249898378,
+    "certificate": 0.003255723000620492
+   },
+   "steps": 29,
+   "stop": "certified"
+  },
+  {
+   "times": {
+    "pricing": 3.048993327989592,
+    "pricing_dense": 3.0427547739527654,
+    "setup": 3.435417300905101,
+    "pcg": 76.28400796279311,
+    "line_search": 2.364998635748634,
+    "factor": 39.87099414478871,
+    "certificate": 0.041030416992725804,
+    "pricing_fonly": 0.006395456948666833
+   },
+   "steps": 45,
+   "stop": "certified"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+  "protocol": {
+    "threads": 1,
+    "solve_limit_seconds": 3600,
+    "host_memory_limit_gib": 64,
+    "precision": "FP64",
+    "tolerances": {
+      "M": 1e-05,
+      "H": 1e-08
+    },
+    "certification": "Independent evaluation in original problem coordinates.",
+    "time": {
+      "run": "Wall time from the wrapper's first clock reading through the driver's return, including imports, input loading and kernel setup. Reported driver audit and solution writes are deducted. Saving the returned point in the wrapper and independent benchmark evaluation take place afterward.",
+      "lcot2d": "Driver total starting after the first phase-I solver construction, plus duplicate detection and reduction time and all timed phase1.make calls. Process startup, imports, input loading, earlier warm-up, the driver's final audit, solution serialization and independent benchmark evaluation are outside this window."
+    }
+  },
+  "release_manifest": {
+    "path": "bippa/_frozen/MANIFEST.md5",
+    "md5": "1069b4788d3a1d5c3a7866fdadf0ed45",
+    "sha256": "8fec3999d5145279e636468598e57610177bb9a08874913b18345df1be52dbd0"
+  },
+  "record": "reproduce/records/bippa_classes_BD.json",
+  "cells": 54,
+  "accurate": 54,
+  "cells_by_paper_label": {
+    "B1": 6,
+    "B2": 6,
+    "C1": 6,
+    "C2": 6,
+    "C3": 6,
+    "C4": 6,
+    "D1": 6,
+    "D2": 6,
+    "D3": 6
+  }
+}

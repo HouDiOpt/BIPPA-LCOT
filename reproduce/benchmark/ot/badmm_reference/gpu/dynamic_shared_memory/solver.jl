@@ -1,0 +1,6 @@
+src=joinpath(@__DIR__,"../gpu_diagnostics/solver.jl")
+s=read(src,String)
+s=replace(s,"CuStaticSharedArray(Float64,512);mu=CuStaticSharedArray(Float64,512)"=>"CuDynamicSharedArray(Float64,N);mu=CuDynamicSharedArray(Float64,N,8N)","m2=CuStaticSharedArray(Float64,512)"=>"m2=CuDynamicSharedArray(Float64,N,16N)","L<=512"=>"L<=2048")
+s=replace(s,"@cuda threads=256 blocks=L*L dual_kernel!(w.dual,w.A,w.B,L,scale,N)"=>"begin; ker=@cuda launch=false dual_kernel!(w.dual,w.A,w.B,L,scale,N); CUDA.attributes(ker.fun)[CUDA.FUNC_ATTRIBUTE_MAX_DYNAMIC_SHARED_SIZE_BYTES]=24N; ker(w.dual,w.A,w.B,L,scale,N;threads=256,blocks=L*L,shmem=24N); end")
+s=replace(s,"include_string(Main,diag_loop,"=>"diag_loop=replace_once(diag_loop,\"structured_final(k,p,cd)\",\"(;gpu_pg_structured(k,p,cw)...,eta_d=gpu_dual_structured(k,p,cd,cw))\"); include_string(Main,diag_loop,")
+include_string(Main,s,src)

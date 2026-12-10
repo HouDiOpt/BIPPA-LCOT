@@ -1,0 +1,55 @@
+[build-system]
+requires = ["setuptools>=77", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bippa-lcot"
+version = "1.0.0"
+description = "BIPPA for linearly constrained optimal transport"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "THIRD_PARTY.md"]
+requires-python = ">=3.10"
+authors = [{name = "Di Hou"}, {name = "Tianyun Tang"}, {name = "Kim-Chuan Toh"}]
+dependencies = ["numpy", "scipy", "numba"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: C++",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Scientific/Engineering :: Mathematics",
+]
+
+[project.urls]
+Homepage = "https://github.com/HouDiOpt/BIPPA-LCOT"
+
+[project.optional-dependencies]
+gpu = ["cupy-cuda12x[ctk]"]
+compare = ["pot", "highspy"]
+all = ["cupy-cuda12x[ctk]", "pot", "highspy"]
+docs = ["sphinx", "myst-parser", "furo"]
+
+[tool.setuptools]
+packages = ["bippa", "bippa.bench", "bippa.bench.generators"]
+include-package-data = true
+
+[tool.setuptools.package-data]
+bippa = ["_frozen/*.py", "_frozen/*.cpp", "_frozen/*.json", "_frozen/*.md*", "_frozen/vendor/**/*.py",
+         "_frozen/prebuilt/**/*"]
+
+[tool.cibuildwheel]
+# The wheel is py3-none-<platform>: one Python version per platform is enough.
+build = "cp312-*"
+skip = "*-musllinux* *-win32 *-manylinux_i686"
+before-build = "python -m pip install numpy && python {project}/tools/build_prebuilt.py --clean"
+test-command = "python {project}/examples/bounded.py"
+
+[tool.pytest.ini_options]
+markers = [
+    "stress: full stress sweep (select with -m stress or set BIPPA_STRESS=1)",
+    "gpu: requires CUDA and BIPPA_TEST_GPU=1",
+]

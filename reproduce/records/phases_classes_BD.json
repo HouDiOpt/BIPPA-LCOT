@@ -1,0 +1,257 @@
+{
+ "cells": {
+  "B1_cpu4096": {
+   "total": 5.808439237643142,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 1.9398441526382157,
+    "aggregation": 0.00706149400502909,
+    "ident": 1.3631211280007847,
+    "newton": 0.4250978759955615,
+    "pricing": 1.2308520809892798,
+    "cert": 0.12308838599710725,
+    "sweeps": 0.7193741200171644
+   }
+  },
+  "B1_gpu16384": {
+   "total": 1.4473167342145525,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 0.5819817092339571,
+    "aggregation": 0.026244625987601466,
+    "ident": 0.38760237699898425,
+    "newton": 0.12460988396196626,
+    "pricing": 0.15737352200085297,
+    "cert": 0.036012305004987866,
+    "sweeps": 0.13349231102620251
+   }
+  },
+  "B2_cpu4096": {
+   "total": 4.1257613801808475,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 1.656506346169408,
+    "aggregation": 0.0071548929990967736,
+    "ident": 0.8231211390229873,
+    "newton": 0.4570918060198892,
+    "pricing": 0.6423667850031052,
+    "cert": 0.04726882200338878,
+    "sweeps": 0.49225158896297216
+   }
+  },
+  "B2_gpu16384": {
+   "total": 2.133873300873873,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 0.7523882588717044,
+    "aggregation": 0.027458338998258114,
+    "ident": 0.4019577490107622,
+    "newton": 0.32376356508757453,
+    "pricing": 0.3510215100104688,
+    "cert": 0.03585059000761248,
+    "sweeps": 0.24143328888749238
+   }
+  },
+  "C1_cpu4096": {
+   "total": 18.271119227050804,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 6.685498397055198,
+    "aggregation": 0.0,
+    "ident": 4.405756916996324,
+    "newton": 6.007454262871761,
+    "pricing": 1.0696725780144334,
+    "cert": 0.0461866890109377,
+    "sweeps": 0.05655038310214877
+   }
+  },
+  "C1_gpu16384": {
+   "total": 103.23635701401508,
+   "coarse": true,
+   "aggregated": false,
+   "seg": {
+    "early": 16.2733909850067,
+    "aggregation": 0.0,
+    "ident": 0.42337714800669346,
+    "sweeps": 0.4112204923767422,
+    "newton": 82.96436666107236,
+    "pricing": 3.1185867187091656,
+    "cert": 0.04541500884342411
+   },
+   "reduced_split": "the fine reduced-step loop is divided by the shares measured in a rerun of the same cell (same package, input and lane; 45 steps, identical eta) that recorded the stage times at the end of the coarse level; records of that rerun: records/c1_gpu16384_split.json"
+  },
+  "C2_cpu4096": {
+   "total": 5.368436376567943,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 3.684062324569923,
+    "aggregation": 0.0636824809917016,
+    "ident": 1.0877246980089694,
+    "newton": 0.2855210380075732,
+    "pricing": 0.18910244101425633,
+    "cert": 0.04048225701262709,
+    "sweeps": 0.017861136962892488
+   }
+  },
+  "C2_gpu16384": {
+   "total": 4.493810488288808,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 2.5392754432971643,
+    "aggregation": 0.2579473999940092,
+    "ident": 0.7858473419910297,
+    "newton": 0.54640505205316,
+    "pricing": 0.27057325198256876,
+    "cert": 0.05062087198894005,
+    "sweeps": 0.043141126981936395
+   }
+  },
+  "C3_cpu4096": {
+   "total": 4.8869644218348185,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 1.6105110218331902,
+    "aggregation": 0.06284892000257969,
+    "ident": 0.4282976980030071,
+    "newton": 2.4219096357701346,
+    "pricing": 0.2626833090034779,
+    "cert": 0.02779092700802721,
+    "sweeps": 0.07292291021440178
+   }
+  },
+  "C3_gpu16384": {
+   "total": 5.7978879171252515,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 1.21823262612196,
+    "aggregation": 0.24078836300759576,
+    "ident": 0.2632468230003724,
+    "newton": 3.806696557934629,
+    "pricing": 0.1684774729947094,
+    "cert": 0.040631080002640374,
+    "sweeps": 0.059814994063344784
+   }
+  },
+  "C4_cpu4096": {
+   "total": 22.647687830824875,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 2.701559967835206,
+    "aggregation": 0.004942877989378758,
+    "ident": 0.6547297739889473,
+    "newton": 14.913294320882414,
+    "pricing": 1.138684072997421,
+    "cert": 0.047652446999563836,
+    "sweeps": 3.1868243701319443
+   }
+  },
+  "C4_gpu16384": {
+   "total": 18.661726231419593,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 2.2108981164148953,
+    "aggregation": 0.019260186003521085,
+    "ident": 0.4043322239886038,
+    "newton": 11.95646002808644,
+    "pricing": 0.6253429399657762,
+    "cert": 0.05868857698806096,
+    "sweeps": 3.386744159972295
+   }
+  },
+  "D1_cpu4096": {
+   "total": 23.892822036340476,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 8.631789264337385,
+    "aggregation": 0.0069314040010795,
+    "ident": 5.736709246993996,
+    "newton": 4.199168811013806,
+    "pricing": 2.9502273890102515,
+    "cert": 0.27983347298868466,
+    "sweeps": 2.0881624479952734
+   }
+  },
+  "D1_gpu16384": {
+   "total": 10.251874917554625,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 3.628662506559005,
+    "aggregation": 0.027564646006794646,
+    "ident": 3.1668667269841535,
+    "newton": 1.370833196953754,
+    "pricing": 1.1122257280076155,
+    "cert": 0.18450461998872925,
+    "sweeps": 0.7612174930545734
+   }
+  },
+  "D2_cpu4096": {
+   "total": 3.768576427384687,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 1.106352790382516,
+    "aggregation": 0.06731071400281508,
+    "ident": 1.0387700690043857,
+    "newton": 0.12580586297553964,
+    "pricing": 1.0816404329816578,
+    "cert": 0.12692409800365567,
+    "sweeps": 0.2217724600341171
+   }
+  },
+  "D2_gpu16384": {
+   "total": 1.7791581071113782,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 0.5701887981166678,
+    "aggregation": 0.2603747349930927,
+    "ident": 0.5215520680067129,
+    "newton": 0.03646312798082363,
+    "pricing": 0.22385660897998605,
+    "cert": 0.051116289003402926,
+    "sweeps": 0.11560648003069218
+   }
+  },
+  "D3_cpu4096": {
+   "total": 12.624338135115067,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 4.80119088311676,
+    "aggregation": 0.003920030998415314,
+    "ident": 1.3572051329974784,
+    "newton": 2.6559045879985206,
+    "pricing": 1.6522258709883317,
+    "cert": 0.05555727799946908,
+    "sweeps": 2.098334351016092
+   }
+  },
+  "D3_gpu16384": {
+   "total": 6.513064384884306,
+   "coarse": false,
+   "aggregated": false,
+   "seg": {
+    "early": 2.654632186882768,
+    "aggregation": 0.01840221900783945,
+    "ident": 0.6399515779921785,
+    "newton": 1.842084124989924,
+    "pricing": 0.5282558949984377,
+    "cert": 0.06618536499445327,
+    "sweeps": 0.7635530160187045
+   }
+  }
+ }
+}

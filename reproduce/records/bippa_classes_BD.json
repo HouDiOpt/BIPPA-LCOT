@@ -1,0 +1,1084 @@
+{
+  "results": [
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C2",
+      "id": "bippa_cpu_A1_4096_H",
+      "status": "accurate",
+      "time": 5.368436376567943,
+      "eta_max": 7.95621499099095e-09,
+      "peak_rss_bytes": 1154473984,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.40794909942986995,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.40794909942986995
+      }
+    },
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C2",
+      "id": "bippa_cpu_A1_4096_M",
+      "status": "accurate",
+      "time": 5.060631133561501,
+      "eta_max": 8.822519865497917e-06,
+      "peak_rss_bytes": 1192787968,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.40794909942986995,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.40794909942986995
+      }
+    },
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C2",
+      "id": "bippa_gpu_A1_4096_H",
+      "status": "accurate",
+      "time": 1.284897200950411,
+      "eta_max": 7.956191713774253e-09,
+      "peak_rss_bytes": 855994368,
+      "peak_gpu_bytes": 1708195840,
+      "attempts": 1,
+      "setup_seconds": 0.002878592045988171,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.002878592045988171
+      }
+    },
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C2",
+      "id": "bippa_gpu_A1_4096_M",
+      "status": "accurate",
+      "time": 0.6536617929357931,
+      "eta_max": 8.82251986549764e-06,
+      "peak_rss_bytes": 981598208,
+      "peak_gpu_bytes": 1708195840,
+      "attempts": 1,
+      "setup_seconds": 0.002878592045988171,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.002878592045988171
+      }
+    },
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "C2",
+      "id": "bippa_gpu_A1_16384_H",
+      "status": "accurate",
+      "time": 4.493810488288808,
+      "eta_max": 5.642791297079076e-09,
+      "peak_rss_bytes": 3035201536,
+      "peak_gpu_bytes": 17814323200,
+      "attempts": 1,
+      "setup_seconds": 0.02593738469359863,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02593738469359863
+      }
+    },
+    {
+      "paper": "C2",
+      "family": "A1",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "C2",
+      "id": "bippa_gpu_A1_16384_M",
+      "status": "accurate",
+      "time": 3.875956496325024,
+      "eta_max": 5.5824644404354275e-06,
+      "peak_rss_bytes": 3035312128,
+      "peak_gpu_bytes": 17814323200,
+      "attempts": 1,
+      "setup_seconds": 0.02593738469359863,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02593738469359863
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C4",
+      "id": "bippa_cpu_A3_4096_H",
+      "status": "accurate",
+      "time": 22.647687830824875,
+      "eta_max": 9.773262940132665e-09,
+      "peak_rss_bytes": 1301159936,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.09290218716253976,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.09290218716253976
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C4",
+      "id": "bippa_cpu_A3_4096_M",
+      "status": "accurate",
+      "time": 7.713372211824176,
+      "eta_max": 7.071624033087379e-06,
+      "peak_rss_bytes": 1043132416,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.09290218716253976,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.09290218716253976
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C4",
+      "id": "bippa_gpu_A3_4096_H",
+      "status": "accurate",
+      "time": 1.7980138427499088,
+      "eta_max": 9.773262940150489e-09,
+      "peak_rss_bytes": 1172738048,
+      "peak_gpu_bytes": 2939224064,
+      "attempts": 1,
+      "setup_seconds": 0.01253710924562879,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.01253710924562879
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C4",
+      "id": "bippa_gpu_A3_4096_M",
+      "status": "accurate",
+      "time": 0.6741248037412635,
+      "eta_max": 7.071624033086096e-06,
+      "peak_rss_bytes": 952127488,
+      "peak_gpu_bytes": 1269891072,
+      "attempts": 1,
+      "setup_seconds": 0.01253710924562879,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.01253710924562879
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "C4",
+      "id": "bippa_gpu_A3_16384_H",
+      "status": "accurate",
+      "time": 18.661726231419593,
+      "eta_max": 6.441484405917676e-09,
+      "peak_rss_bytes": 3104428032,
+      "peak_gpu_bytes": 13332709376,
+      "attempts": 1,
+      "setup_seconds": 0.03228493757139072,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.03228493757139072
+      }
+    },
+    {
+      "paper": "C4",
+      "family": "A3",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "C4",
+      "id": "bippa_gpu_A3_16384_M",
+      "status": "accurate",
+      "time": 5.849513700444944,
+      "eta_max": 5.702972424756205e-06,
+      "peak_rss_bytes": 2970324992,
+      "peak_gpu_bytes": 10063249408,
+      "attempts": 1,
+      "setup_seconds": 0.03228493757139072,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.03228493757139072
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "B1",
+      "id": "bippa_cpu_S1_4096_H",
+      "status": "accurate",
+      "time": 5.808439237643142,
+      "eta_max": 8.672208971658825e-09,
+      "peak_rss_bytes": 924434432,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13802039037273062,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13802039037273062
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "B1",
+      "id": "bippa_cpu_S1_4096_M",
+      "status": "accurate",
+      "time": 4.877955351616947,
+      "eta_max": 3.1076003520668518e-06,
+      "peak_rss_bytes": 937074688,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13802039037273062,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13802039037273062
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "B1",
+      "id": "bippa_gpu_S1_4096_H",
+      "status": "accurate",
+      "time": 0.4117277969799886,
+      "eta_max": 8.67220873433187e-09,
+      "peak_rss_bytes": 912506880,
+      "peak_gpu_bytes": 1167130624,
+      "attempts": 1,
+      "setup_seconds": 0.010910343027632052,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010910343027632052
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "B1",
+      "id": "bippa_gpu_S1_4096_M",
+      "status": "accurate",
+      "time": 0.3228575719714115,
+      "eta_max": 3.1076003469950527e-06,
+      "peak_rss_bytes": 929173504,
+      "peak_gpu_bytes": 1139867648,
+      "attempts": 1,
+      "setup_seconds": 0.010910343027632052,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010910343027632052
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "B1",
+      "id": "bippa_gpu_S1_16384_H",
+      "status": "accurate",
+      "time": 1.4473167342145525,
+      "eta_max": 9.922991833901077e-09,
+      "peak_rss_bytes": 1155198976,
+      "peak_gpu_bytes": 7070613504,
+      "attempts": 1,
+      "setup_seconds": 0.02508774377230392,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02508774377230392
+      }
+    },
+    {
+      "paper": "B1",
+      "family": "S1",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "B1",
+      "id": "bippa_gpu_S1_16384_M",
+      "status": "accurate",
+      "time": 1.2270814832224342,
+      "eta_max": 8.043365671913469e-06,
+      "peak_rss_bytes": 1615491072,
+      "peak_gpu_bytes": 7070613504,
+      "attempts": 1,
+      "setup_seconds": 0.02508774377230392,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02508774377230392
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "B2",
+      "id": "bippa_cpu_S2_4096_H",
+      "status": "accurate",
+      "time": 4.1257613801808475,
+      "eta_max": 6.109284148096052e-09,
+      "peak_rss_bytes": 869081088,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13547990182087233,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13547990182087233
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "B2",
+      "id": "bippa_cpu_S2_4096_M",
+      "status": "accurate",
+      "time": 3.391044382175096,
+      "eta_max": 5.319169017608478e-06,
+      "peak_rss_bytes": 869089280,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13547990182087233,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13547990182087233
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "B2",
+      "id": "bippa_gpu_S2_4096_H",
+      "status": "accurate",
+      "time": 0.6469218504583978,
+      "eta_max": 6.109203244065224e-09,
+      "peak_rss_bytes": 911228928,
+      "peak_gpu_bytes": 1051787264,
+      "attempts": 1,
+      "setup_seconds": 0.010961186539702794,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010961186539702794
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "B2",
+      "id": "bippa_gpu_S2_4096_M",
+      "status": "accurate",
+      "time": 0.3259868224498632,
+      "eta_max": 5.31918064804746e-06,
+      "peak_rss_bytes": 954892288,
+      "peak_gpu_bytes": 1028718592,
+      "attempts": 1,
+      "setup_seconds": 0.010961186539702794,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.010961186539702794
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "B2",
+      "id": "bippa_gpu_S2_16384_H",
+      "status": "accurate",
+      "time": 2.133873300873873,
+      "eta_max": 4.620474126460325e-09,
+      "peak_rss_bytes": 1144852480,
+      "peak_gpu_bytes": 7070613504,
+      "attempts": 1,
+      "setup_seconds": 0.023089900133001606,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.023089900133001606
+      }
+    },
+    {
+      "paper": "B2",
+      "family": "S2",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "B2",
+      "id": "bippa_gpu_S2_16384_M",
+      "status": "accurate",
+      "time": 1.6394033508691592,
+      "eta_max": 2.1459488886448974e-06,
+      "peak_rss_bytes": 1288445952,
+      "peak_gpu_bytes": 7389380608,
+      "attempts": 1,
+      "setup_seconds": 0.023089900133001606,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.023089900133001606
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C1",
+      "id": "bippa_cpu_S3_4096_H",
+      "status": "accurate",
+      "time": 18.271119227050804,
+      "eta_max": 2.0151173818017702e-11,
+      "peak_rss_bytes": 1080307712,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.3265270949486876,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.3265270949486876
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C1",
+      "id": "bippa_cpu_S3_4096_M",
+      "status": "accurate",
+      "time": 16.644951903057517,
+      "eta_max": 5.7885601446777045e-06,
+      "peak_rss_bytes": 1049923584,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.3265270949486876,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.3265270949486876
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C1",
+      "id": "bippa_gpu_S3_4096_H",
+      "status": "accurate",
+      "time": 10.57366425798682,
+      "eta_max": 1.0771396448673905e-11,
+      "peak_rss_bytes": 1016954880,
+      "peak_gpu_bytes": 2544959488,
+      "attempts": 1,
+      "setup_seconds": 0.014535245005390607,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.014535245005390607
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C1",
+      "id": "bippa_gpu_S3_4096_M",
+      "status": "accurate",
+      "time": 9.344404313989799,
+      "eta_max": 5.3651101738795565e-06,
+      "peak_rss_bytes": 1013157888,
+      "peak_gpu_bytes": 2540765184,
+      "attempts": 1,
+      "setup_seconds": 0.014535245005390607,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.014535245005390607
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "C1",
+      "id": "bippa_gpu_S3_16384_H",
+      "status": "accurate",
+      "time": 103.23635701401508,
+      "eta_max": 9.37505762241639e-09,
+      "peak_rss_bytes": 3124412416,
+      "peak_gpu_bytes": 9157279744,
+      "attempts": 1,
+      "setup_seconds": 0.08894597599282861,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.08894597599282861
+      }
+    },
+    {
+      "paper": "C1",
+      "family": "S3",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "C1",
+      "id": "bippa_gpu_S3_16384_M",
+      "status": "accurate",
+      "time": 65.4362435490184,
+      "eta_max": 5.47079036605935e-06,
+      "peak_rss_bytes": 3260620800,
+      "peak_gpu_bytes": 9157279744,
+      "attempts": 1,
+      "setup_seconds": 0.08894597599282861,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.08894597599282861
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C3",
+      "id": "bippa_cpu_S4_4096_H",
+      "status": "accurate",
+      "time": 4.8869644218348185,
+      "eta_max": 9.315155802332723e-09,
+      "peak_rss_bytes": 863068160,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13679602717547823,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13679602717547823
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C3",
+      "id": "bippa_cpu_S4_4096_M",
+      "status": "accurate",
+      "time": 2.1702305548378718,
+      "eta_max": 3.7803738829430638e-06,
+      "peak_rss_bytes": 857800704,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.13679602717547823,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.13679602717547823
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "C3",
+      "id": "bippa_gpu_S4_4096_H",
+      "status": "accurate",
+      "time": 4.91376758573378,
+      "eta_max": 7.563415820025482e-09,
+      "peak_rss_bytes": 961142784,
+      "peak_gpu_bytes": 1047592960,
+      "attempts": 1,
+      "setup_seconds": 0.0011945752784470187,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.0011945752784470187
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "C3",
+      "id": "bippa_gpu_S4_4096_M",
+      "status": "accurate",
+      "time": 0.5027858567183046,
+      "eta_max": 3.780373882943172e-06,
+      "peak_rss_bytes": 941592576,
+      "peak_gpu_bytes": 1162936320,
+      "attempts": 1,
+      "setup_seconds": 0.0011945752784470187,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.0011945752784470187
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "C3",
+      "id": "bippa_gpu_S4_16384_H",
+      "status": "accurate",
+      "time": 5.7978879171252515,
+      "eta_max": 9.603904735570428e-09,
+      "peak_rss_bytes": 3247730688,
+      "peak_gpu_bytes": 9216000000,
+      "attempts": 1,
+      "setup_seconds": 0.008773654891058413,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.008773654891058413
+      }
+    },
+    {
+      "paper": "C3",
+      "family": "S4",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "C3",
+      "id": "bippa_gpu_S4_16384_M",
+      "status": "accurate",
+      "time": 1.9253932921103,
+      "eta_max": 5.0072525287341845e-06,
+      "peak_rss_bytes": 2968674304,
+      "peak_gpu_bytes": 9216000000,
+      "attempts": 1,
+      "setup_seconds": 0.008773654891058413,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.008773654891058413
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D3",
+      "id": "bippa_cpu_S5_4096_H",
+      "status": "accurate",
+      "time": 12.624338135115067,
+      "eta_max": 4.071813275547363e-09,
+      "peak_rss_bytes": 1318440960,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.08363828887468117,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.08363828887468117
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D3",
+      "id": "bippa_cpu_S5_4096_M",
+      "status": "accurate",
+      "time": 9.649017802111302,
+      "eta_max": 3.199907005066582e-06,
+      "peak_rss_bytes": 1296392192,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.08363828887468117,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.08363828887468117
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D3",
+      "id": "bippa_gpu_S5_4096_H",
+      "status": "accurate",
+      "time": 0.7021343203238075,
+      "eta_max": 4.071812375481903e-09,
+      "peak_rss_bytes": 927965184,
+      "peak_gpu_bytes": 1641086976,
+      "attempts": 1,
+      "setup_seconds": 0.01171125468624723,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.01171125468624723
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D3",
+      "id": "bippa_gpu_S5_4096_M",
+      "status": "accurate",
+      "time": 0.5385857333172908,
+      "eta_max": 3.1999025661790647e-06,
+      "peak_rss_bytes": 996159488,
+      "peak_gpu_bytes": 1620115456,
+      "attempts": 1,
+      "setup_seconds": 0.01171125468624723,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.01171125468624723
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "D3",
+      "id": "bippa_gpu_S5_16384_H",
+      "status": "accurate",
+      "time": 6.513064384884306,
+      "eta_max": 4.7007483680622425e-09,
+      "peak_rss_bytes": 1553506304,
+      "peak_gpu_bytes": 14872018944,
+      "attempts": 1,
+      "setup_seconds": 0.03297458012636101,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.03297458012636101
+      }
+    },
+    {
+      "paper": "D3",
+      "family": "S5",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "D3",
+      "id": "bippa_gpu_S5_16384_M",
+      "status": "accurate",
+      "time": 4.754578142865316,
+      "eta_max": 1.0172017515700643e-06,
+      "peak_rss_bytes": 2315739136,
+      "peak_gpu_bytes": 14605680640,
+      "attempts": 1,
+      "setup_seconds": 0.03297458012636101,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.03297458012636101
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D2",
+      "id": "bippa_cpu_S6_4096_H",
+      "status": "accurate",
+      "time": 3.768576427384687,
+      "eta_max": 3.0725383401109848e-09,
+      "peak_rss_bytes": 1000534016,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.1400681356244604,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.1400681356244604
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D2",
+      "id": "bippa_cpu_S6_4096_M",
+      "status": "accurate",
+      "time": 2.8065647603871184,
+      "eta_max": 4.450517201091561e-06,
+      "peak_rss_bytes": 1005060096,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.1400681356244604,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.1400681356244604
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D2",
+      "id": "bippa_gpu_S6_4096_H",
+      "status": "accurate",
+      "time": 0.5571361846990897,
+      "eta_max": 3.072538266107072e-09,
+      "peak_rss_bytes": 948269056,
+      "peak_gpu_bytes": 1074855936,
+      "attempts": 1,
+      "setup_seconds": 0.0011746412897934988,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.0011746412897934988
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D2",
+      "id": "bippa_gpu_S6_4096_M",
+      "status": "accurate",
+      "time": 0.4165384687106837,
+      "eta_max": 4.450416370438945e-06,
+      "peak_rss_bytes": 974721024,
+      "peak_gpu_bytes": 1074855936,
+      "attempts": 1,
+      "setup_seconds": 0.0011746412897934988,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.0011746412897934988
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "D2",
+      "id": "bippa_gpu_S6_16384_H",
+      "status": "accurate",
+      "time": 1.7791581071113782,
+      "eta_max": 4.805262388338856e-09,
+      "peak_rss_bytes": 1185918976,
+      "peak_gpu_bytes": 7284523008,
+      "attempts": 1,
+      "setup_seconds": 0.008781860883665615,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.008781860883665615
+      }
+    },
+    {
+      "paper": "D2",
+      "family": "S6",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "D2",
+      "id": "bippa_gpu_S6_16384_M",
+      "status": "accurate",
+      "time": 1.5241592351129825,
+      "eta_max": 6.663296958753101e-06,
+      "peak_rss_bytes": 1374515200,
+      "peak_gpu_bytes": 7483752448,
+      "attempts": 1,
+      "setup_seconds": 0.008781860883665615,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.008781860883665615
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D1",
+      "id": "bippa_cpu_S7_4096_H",
+      "status": "accurate",
+      "time": 23.892822036340476,
+      "eta_max": 4.313669398721453e-09,
+      "peak_rss_bytes": 2920341504,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.7287516736587349,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.7287516736587349
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "cpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D1",
+      "id": "bippa_cpu_S7_4096_M",
+      "status": "accurate",
+      "time": 20.82215366235596,
+      "eta_max": 2.1384704442154067e-06,
+      "peak_rss_bytes": 2952765440,
+      "peak_gpu_bytes": null,
+      "attempts": 1,
+      "setup_seconds": 0.7287516736587349,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.7287516736587349
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "H",
+      "problem": "D1",
+      "id": "bippa_gpu_S7_4096_H",
+      "status": "accurate",
+      "time": 1.304494141008405,
+      "eta_max": 4.313670901715123e-09,
+      "peak_rss_bytes": 984465408,
+      "peak_gpu_bytes": 1842413568,
+      "attempts": 1,
+      "setup_seconds": 0.02369452798629368,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02369452798629368
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "gpu",
+      "n": 4096,
+      "tier": "M",
+      "problem": "D1",
+      "id": "bippa_gpu_S7_4096_M",
+      "status": "accurate",
+      "time": 1.0940218810323188,
+      "eta_max": 2.1384704431582935e-06,
+      "peak_rss_bytes": 1054892032,
+      "peak_gpu_bytes": 1842413568,
+      "attempts": 1,
+      "setup_seconds": 0.02369452798629368,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.02369452798629368
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "H",
+      "problem": "D1",
+      "id": "bippa_gpu_S7_16384_H",
+      "status": "accurate",
+      "time": 10.251874917554625,
+      "eta_max": 9.447047888477793e-09,
+      "peak_rss_bytes": 1230643200,
+      "peak_gpu_bytes": 19963904000,
+      "attempts": 1,
+      "setup_seconds": 0.16376750645173926,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.16376750645173926
+      }
+    },
+    {
+      "paper": "D1",
+      "family": "S7",
+      "platform": "gpu",
+      "n": 16384,
+      "tier": "M",
+      "problem": "D1",
+      "id": "bippa_gpu_S7_16384_M",
+      "status": "accurate",
+      "time": 9.347289460569693,
+      "eta_max": 5.911355193870323e-06,
+      "peak_rss_bytes": 1454190592,
+      "peak_gpu_bytes": 19963904000,
+      "attempts": 1,
+      "setup_seconds": 0.16376750645173926,
+      "setup_detail": {
+        "load": 0.0,
+        "data_generation": 0.16376750645173926
+      }
+    }
+  ]
+}

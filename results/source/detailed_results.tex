@@ -1,0 +1,157 @@
+% !TEX TS-program = pdflatexmk
+% !TEX encoding = UTF-8 Unicode
+% Source of results/detailed_results.pdf. Build: pdflatex, bibtex, pdflatex, pdflatex.
+\documentclass[11pt]{article}
+\usepackage{geometry}
+\geometry{left=2.8cm,right=2.8cm,top=2.5cm,bottom=2.5cm}
+\renewcommand{\baselinestretch}{1.05}
+
+\usepackage{latexsym}
+\usepackage{mathrsfs}
+\usepackage{amsfonts}
+\usepackage{amssymb}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{placeins}
+\usepackage{multirow}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{longtable}
+\usepackage{threeparttable}
+\usepackage{bm}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{color}
+\usepackage{rotating}
+\usepackage{enumitem}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{mathtools}
+\usepackage{caption}
+\captionsetup[table]{font=small,labelfont=bf,labelsep=space,justification=raggedright,singlelinecheck=false}
+\captionsetup[figure]{font=small,labelfont=bf,labelsep=space}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc,shapes.geometric}
+\usepackage{url}
+\usepackage[numbers]{natbib}
+\setlength{\bibsep}{5pt}
+\setcitestyle{numbers,square}
+
+\setlength{\emergencystretch}{3em}
+\renewcommand{\topfraction}{0.9}
+\renewcommand{\bottomfraction}{0.8}
+\renewcommand{\textfraction}{0.07}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{totalnumber}{4}
+\makeatletter\setlength{\@fptop}{0pt}\setlength{\@fpsep}{12pt}\makeatother
+\renewcommand{\theequation}{\thesection.\arabic{equation}}
+\makeatletter
+\@addtoreset{equation}{section}
+\makeatother
+
+\def \beginproof{\par\noindent {\bf Proof.}\ }
+\def \endproof{\leavevmode\unskip\penalty9999\hbox{}\nobreak\hfill\quad\hbox{$\Box$}\vskip .5cm}
+
+
+\usepackage[hidelinks,
+breaklinks=true,
+bookmarks=true,
+bookmarksopen=false,
+draft=false]{hyperref}
+
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\cA}{\mathcal{A}}
+\newcommand{\cD}{\mathcal{D}}
+\newcommand{\cE}{\mathcal{E}}
+\newcommand{\cF}{\mathcal{F}}
+\newcommand{\cI}{\mathcal{I}}
+\newcommand{\cK}{\mathcal{K}}
+\newcommand{\cL}{\mathcal{L}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\cM}{\mathcal{M}}
+\newcommand{\cN}{\mathcal{N}}
+\newcommand{\cP}{\mathcal{P}}
+\newcommand{\cQ}{\mathcal{Q}}
+\newcommand{\cB}{\mathcal{B}}
+\newcommand{\cH}{\mathcal{H}}
+\newcommand{\cJ}{\mathcal{J}}
+\newcommand{\cS}{\mathcal{S}}
+\newcommand{\cV}{\mathcal{V}}
+\newcommand{\cW}{\mathcal{W}}
+\newcommand{\cX}{\mathcal{X}}
+\newcommand{\cY}{\mathcal{Y}}
+\newcommand{\cZ}{\mathcal{Z}}
+\newcommand{\cC}{\mathcal{C}}
+\newcommand{\tb}[1]{\textbf{#1}}
+\newcommand{\coleq}{\coloneqq}
+\newcommand{\inprod}[2]{\langle#1,\,#2\rangle}
+\DeclareMathOperator*{\argmin}{argmin}
+\DeclareMathOperator{\dom}{dom}
+\DeclareMathOperator{\supp}{supp}
+\DeclareMathOperator{\ri}{ri}
+\newcommand{\ours}{BIPPA}
+
+\begin{document}
+\renewcommand{\thesection}{S\arabic{section}}
+\renewcommand{\thetable}{S\arabic{table}}
+\title{Detailed numerical results for ``A Bregman Proximal Point Method with Bound Identification for Linearly Constrained Optimal Transport''}
+\author{
+Di Hou\thanks{Department of Mathematics, National
+University of Singapore, Singapore 119076 ({\tt dihou@u.nus.edu}).}
+\and
+Tianyun Tang\thanks{Department of Statistics, University of Chicago
+({\tt ttang@u.nus.edu}).}
+\and
+Kim-Chuan Toh\thanks{Department of Mathematics, National
+University of Singapore, Singapore 119076 ({\tt mattohkc@nus.edu.sg}).}
+}
+\date{}
+\maketitle
+\section{Detailed results}\label{app:details}
+Tables~\ref{tab:all-cpu} and~\ref{tab:all-gpu} give, for every
+method, problem and tier, the time, $\eta_{\max}$ and the peak memory, in
+the notation of Section~5.3 of the paper. Every time without an
+underline belongs to a solution with $\eta_{\max}\leq{\rm tol}$, and
+the fastest such time of each problem and tier is in bold. For an
+underlined time, $\eta_{\max}$ and the memory are those of the returned point
+or of the point at the time limit, and a dash means that no point is
+available. 
+Tables~\ref{tab:ot-all-cpu}
+and~\ref{tab:ot-all-gpu} give the same results for the kept methods on class A.
+Table~\ref{tab:ot-grid} gives the results of the methods that use the
+grid structure of class A.
+
+Table~\ref{tab:ot-screen} gives the screening of the candidate methods on
+class A in the same format, where tier M of the interior-point methods is
+run without crossover.
+Table~\ref{tab:screen} gives the screening on classes B--D, where the
+interior-point methods are run with crossover in both tiers. In these tables, HiGHS-HiPO and HiGHS-PDLP are the interior-point and PDLP methods of HiGHS~\cite{zanetti2025hipo,huangfu2018parallelizing,lu2023cupdlpc}, PDLP is the method of OR-Tools~\cite{applegate2025pdlp}, cuOpt-Bar is the barrier method of cuOpt~\cite{cuoptsoftware}, Dykstra and Dykstra-stab are the Dykstra method and its stabilized version in the code of~\cite{chu2023ieppa}, and Entropic is the entropic method of~\cite{benamou2015iterative}.
+
+The other methods are those of Table~2 of the paper. Gurobi-DS, Gurobi-Bar
+and Gurobi-PDHG are the methods of Gurobi 13.0.3~\cite{gurobimanual};
+CPLEX-DS, CPLEX-Net and CPLEX-Bar those of CPLEX 22.2~\cite{ibmcplexmanual};
+LEMON-Net and LEMON-CS those of LEMON 1.3.1~\cite{dezso2011lemon};
+POT-EMD that of POT 0.9.5~\cite{POT}; MOSEK-IPM that of
+MOSEK 11~\cite{mosekmanual}; and cuOpt-PDLP that of cuOpt 26.10~\cite{cuoptsoftware}.
+For iEPPA~\cite{chu2023ieppa}, SqSN~\cite{hou2024sparse},
+HPR-LP~\cite{chen2025hprlp}, cuPDLPx~\cite{lu2025cupdlpx},
+PDOT~\cite{lu2024pdot}, BADMM and BADMM-2D~\cite{hou2026otbadmm},
+HOT~\cite{zhang2025hot}, HALO~\cite{xia2026halo} and
+HELLO~\cite{xia2026hello}, we use the code of the cited work.
+
+ 
+
+\bigskip
+\setlength{\floatsep}{8pt plus 2pt minus 2pt} % appendix: two GPU tables per page
+\input{tables/tab_all}
+\bigskip
+\input{tables/tab_ot_all}
+\bigskip
+\input{tables/tab_ot_grid}
+\input{tables/tab_screen}
+
+
+\bibliographystyle{spmpsci}
+\bibliography{references}
+\end{document}

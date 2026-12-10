@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.venv/
+build/
+dist/
+out/
+
+/reproduce/inputs/
+*.log
+
+# Prebuilt fallback libraries go into wheels only.
+/bippa/_frozen/prebuilt/

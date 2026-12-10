@@ -1,0 +1,123 @@
+"""Behaviour table and residual traces.
+
+Usage: make_lcot_behaviour.py BEHAVIOUR.json OUT_TEX OUT_PDF [A_CELLS.json [A_TRACES.json]]
+
+Table: tier H, GPU, n=16384, one row per problem. Shares are fractions of the solved problem (after the
+aggregation of identical rows and columns); repairs are the pricing rounds that added entries to the free set.
+Figure: eta_max after every full step and every reduced step for the traced problems.
+"""
+import json
+import os
+import sys
+
+import matplotlib
+matplotlib.use('Agg')
+import matplotlib.pyplot as plt  # noqa: E402
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lcot_data import OT_PROBLEMS, PROBLEMS, RecordIndex, record_read  # noqa: E402
+
+COLORS = {4096: '#2a78d6', 16384: '#eb6834'}
+MARKERS = {4096: 'o', 16384: 's'}
+
+
+def pct(x):
+    return f'{100 * x:.2f}' if x < 0.1 else f'{100 * x:.1f}'
+
+
+def row(p, c):
+    coarse = c['switch_eta'] is None
+    early = r'\textendash' if coarse else str(c['phase1_iterations'])
+    return ' & '.join([p, pct(c['free_share_identification']), pct(c['free_share_end']), early,
+                      str(c['bppa_steps']), str(c['newton_steps']), str(c['pcg_iterations']),
+                      str(c['repairs_with_pricing_adds'])]) + r' \\'
+
+
+def table(cells, n=16384, acells=None):
+    out = [r'\begin{table}[!htbp]', r'\centering', r'\begin{threeparttable}',
+           rf'\caption{{Statistics of \ours{{}}, tier H, GPU, $m=n={n}$.}}\label{{tab:behaviour}}',
+           r'\begin{footnotesize}', r'\setlength{\tabcolsep}{4pt}', r'\begin{tabular}{lrrrrrrr}', r'\toprule',
+           r'& \multicolumn{2}{c}{$|\cR|/mn$ (\%)} & \multicolumn{2}{c}{Steps} & Newton & CG & \\',
+           r'\cmidrule(lr){2-3}\cmidrule(lr){4-5}',
+           r'Problem & ident. & end & full & reduced & its. & its. & Repairs \\', r'\midrule']
+    if acells is not None:
+        for p, _ in OT_PROBLEMS:
+            out.append(row(p, acells[f'{p}_gpu{n}']))
+    for p, _ in PROBLEMS:
+        out.append(row(p, cells[f'{p}_gpu{n}']))
+    out += [r'\bottomrule', r'\end{tabular}', r'\end{footnotesize}', r'\end{threeparttable}', r'\end{table}']
+    return out
+
+
+DESC = {'A1': 'OT, WhiteNoise', 'A2': 'OT, ClassicImages', 'B1': 'capacity-constrained OT', 'B2': 'capacity-constrained OT on a grid', 'C1': 'Pareto transport',
+        'C2': 'random assignment', 'C3': 'balanced allocation', 'C4': 'stochastic ranking',
+        'D1': 'B1 with side constraints', 'D2': 'C3 with capacities', 'D3': 'C4 with capacities'}
+
+
+def figure(traces, out):
+    from figstyle import INK, MUTED, SERIES, apply
+    from matplotlib.lines import Line2D
+    from matplotlib.ticker import MaxNLocator
+    apply()
+    probs = sorted({t['problem'] for t in traces.values()}, key=[p for p, _ in OT_PROBLEMS + PROBLEMS].index)
+    grid = len(probs) == 4   # 2x2 layout
+    if grid:
+        fig, ax2 = plt.subplots(2, 2, figsize=(6.5, 4.6), sharey=True)
+        axes = list(ax2.flat)
+    else:
+        fig, axes = plt.subplots(1, len(probs), figsize=(6.5, 2.5), sharey=True)
+    left = [0, 2] if grid else [0]
+    bottom = [2, 3] if grid else list(range(len(probs)))
+    sizes = sorted({t['n'] for t in traces.values()})
+    for i, (ax, p) in enumerate(zip(axes, probs)):
+        for key, t in traces.items():
+            if t['problem'] != p:
+                continue
+            c = SERIES[sizes.index(t['n'])]
+            k1 = len(t['phase1'])
+            xs = list(range(1, k1 + 1)) + [k1 + s['step'] for s in t['bppa']]
+            ys = [r['eta_max'] for r in t['phase1']] + [s['eta_max'] for s in t['bppa']]
+            ax.plot(xs, ys, color=c, marker='o', ms=2.6, lw=1.2, zorder=3)
+            ax.axvline(k1 + 0.5, color=c, lw=0.9, ls=(0, (2, 2)), zorder=2)
+        ax.axhline(1e-8, color=MUTED, lw=0.7, ls='-', zorder=1)
+        ax.set_yscale('log')
+        ax.set_ylim(3e-9, 1)
+        ax.grid(axis='y', color='#ecebe7', lw=0.5, zorder=0)
+        ax.set_title(f'{p} ({DESC[p]})', fontsize=8, color=INK)
+        if i in bottom:
+            ax.set_xlabel('step', fontsize=8)
+        ax.set_xlim(left=0)
+        ax.xaxis.set_major_locator(MaxNLocator(integer=True, nbins=5))
+        ax.tick_params(labelsize=7.5)
+    for i in left:
+        axes[i].set_ylabel(r'$\eta_{\max}$', fontsize=8.5)
+        axes[i].text(0.3, 1.25e-8, 'tol', fontsize=7, color=MUTED, va='bottom')
+    hs = [Line2D([], [], color=SERIES[i], marker='o', ms=2.6, lw=1.2, label=f'$m=n={n}$') for i, n in enumerate(sizes)]
+    hs += [Line2D([], [], color=MUTED, lw=0.9, ls=(0, (2, 2)), label='identification')]
+    fig.legend(handles=hs, loc='lower center', ncol=3, fontsize=7.5, frameon=False, bbox_to_anchor=(0.5, 0.0))
+    fig.tight_layout(rect=(0, 0.045 if grid else 0.07, 1, 1), w_pad=0.6, h_pad=0.8)
+    fig.savefig(out)
+    fig.savefig(out.replace('.pdf', '.png'), dpi=200)
+
+
+def main():
+    d = json.load(open(sys.argv[1]))
+    stamp = [f'% generated by make_lcot_behaviour.py from {os.path.basename(sys.argv[1])}']
+    acells = None
+    traces = dict(d['eta_traces'])
+    for key in traces:
+        record_read(sys.argv[1], f'eta_traces/{key}')
+    if len(sys.argv) > 4:
+        acells = RecordIndex(sys.argv[4], json.load(open(sys.argv[4])))
+        stamp[0] += ' + class A ' + os.path.basename(sys.argv[4])
+    if len(sys.argv) > 5:
+        class_a_traces = json.load(open(sys.argv[5]))
+        for key in class_a_traces:
+            record_read(sys.argv[5], key)
+        traces.update(class_a_traces)
+    open(sys.argv[2], 'w').write('\n'.join(stamp + table(RecordIndex(sys.argv[1], d['cells'], section='cells'), acells=acells)) + '\n')
+    figure(traces, sys.argv[3])
+
+
+if __name__ == '__main__':
+    main()
